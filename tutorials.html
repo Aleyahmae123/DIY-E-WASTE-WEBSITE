@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorials | Reboot & Restore</title>
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="tutorials.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="recycling.png" type="png">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-left">
+      <img src="recycling.png" alt="Logo">
+      <div class="brand">Reboot & Restore</div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="tutorials.html">Tutorials</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="search">
+        <input type="search" placeholder="Search…" aria-label="Search" />
+        <svg viewBox="0 0 24 25" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+
+      <ul class="accounts">
+        <li><a class="login">Login</a></li>
+        <li><a class="signUp">Sign up</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+    <h1 class="page-title">DIY Tutorials</h1>
+    <p class="subtitle">Click a tutorial to see the materials needed</p>
+
+    <div class="tutorial-grid">
+      <!-- Tutorial Card -->
+      <div class="tutorial-card" data-materials="Scissors, Glue, Old Magazines">
+        <video class="tutorial-video" src="sample1.mp4" controls></video>
+        <h2 class="tutorial-title">Recycling Keyboard</h2>
+      </div>
+
+      <div class="tutorial-card" data-materials="Plastic Bottles, Paint, Tape">
+        <video class="tutorial-video" src="sample2.mp4" controls></video>
+        <h2 class="tutorial-title">Monitor Decoration</h2>
+      </div>
+
+      <div class="tutorial-card" data-materials="Cardboard, String, Paint">
+        <video class="tutorial-video" src="sample3.mp4" controls></video>
+        <h2 class="tutorial-title">Cable Organizer</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP MODAL -->
+  <div class="modal" id="materialsModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Materials Needed</h2>
+      <ul id="materialsList"></ul>
+    </div>
+  </div>
+
+  <script src="tutorials.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
